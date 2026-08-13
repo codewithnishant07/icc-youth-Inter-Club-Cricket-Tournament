@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICC YOUTH 2026 - Inter-Club Cricket Tournament</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            DEFAULT: '#f59e0b',
+                            light: '#fbbf24',
+                            dark: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-amber-500 selection:text-black">
+
+    <!-- Header Navigation -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-zinc-950/80 border-b border-zinc-800">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa-solid font-bold text-amber-500 text-2xl fa-trophy"></i>
+                <span class="text-xl font-extrabold tracking-wider bg-gradient-to-r from-amber-400 to-yellow-200 bg-clip-text text-transparent">ICC YOUTH 2026</span>
+            </div>
+            <a href="#register" class="bg-amber-500 hover:bg-amber-400 text-zinc-950 font-bold px-4 py-2 rounded-lg transition duration-200 text-sm shadow-lg shadow-amber-500/10">Register Team</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative py-20 px-4 text-center overflow-hidden border-b border-zinc-800">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-amber-500/10 via-transparent to-transparent"></div>
+        <div class="max-w-4xl mx-auto relative z-10">
+            <span class="inline-block bg-amber-500/10 border border-amber-500/30 text-amber-400 font-semibold text-xs px-3 py-1 rounded-full uppercase tracking-widest mb-4">Inter-Club Cricket Tournament</span>
+            <h1 class="text-4xl md:text-6xl font-black tracking-tight mb-6 uppercase">Battle for Glory at <span class="bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500 bg-clip-text text-transparent">ICC Youth 2026</span></h1>
+            <p class="text-lg md:text-xl text-zinc-400 max-w-2xl mx-auto mb-8">Gather your squad, display your skills, and take home the ultimate championship trophy.</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto text-left">
+                <div class="bg-zinc-900/60 border border-zinc-800 p-4 rounded-xl flex items-center space-x-3">
+                    <i class="fa-regular fa-calendar-days text-amber-500 text-2xl"></i>
+                    <div>
+                        <div class="text-xs text-zinc-400 uppercase font-semibold">Date</div>
+                        <div class="text-sm font-bold">Sept 20, 2026</div>
+                    </div>
+                </div>
+                <div class="bg-zinc-900/60 border border-zinc-800 p-4 rounded-xl flex items-center space-x-3">
+                    <i class="fa-solid fa-location-dot text-amber-500 text-2xl"></i>
+                    <div>
+                        <div class="text-xs text-zinc-400 uppercase font-semibold">Location</div>
+                        <div class="text-sm font-bold">St. Xavier School, Guledgudd</div>
+                    </div>
+                </div>
+                <div class="bg-zinc-900/60 border border-zinc-800 p-4 rounded-xl flex items-center space-x-3">
+                    <i class="fa-solid fa-ticket text-amber-500 text-2xl"></i>
+                    <div>
+                        <div class="text-xs text-zinc-400 uppercase font-semibold">Category & Fee</div>
+                        <div class="text-sm font-bold">16+ Youth | ₹500/Team</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Container -->
+    <main class="max-w-6xl mx-auto px-4 py-16 space-y-20">
+
+        <!-- Prizes Section -->
+        <section>
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold uppercase tracking-wide">Tournament <span class="text-amber-500">Prizes</span></h2>
+                <div class="h-1 w-16 bg-amber-500 mx-auto mt-2 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 2nd Place -->
+                <div class="bg-zinc-900/40 border border-zinc-800 p-6 rounded-2xl text-center md:order-1 flex flex-col justify-between hover:border-zinc-700 transition">
+                    <div>
+                        <i class="fa-solid fa-medal text-slate-300 text-4xl mb-4"></i>
+                        <h3 class="text-xl font-bold text-zinc-300 mb-1">Runner Up</h3>
+                        <div class="text-3xl font-extrabold text-white my-2">₹3,000</div>
+                    </div>
+                    <span class="text-xs text-zinc-500 uppercase tracking-widest font-semibold mt-4">+ Official Trophy</span>
+                </div>
+                <!-- 1st Place -->
+                <div class="bg-gradient-to-b from-amber-500/10 to-zinc-900 border-2 border-amber-500/50 p-8 rounded-2xl text-center md:-translate-y-4 md:order-2 flex flex-col justify-between shadow-xl shadow-amber-500/5">
+                    <div>
+                        <span class="bg-amber-500 text-zinc-950 text-xs font-black uppercase px-3 py-1 rounded-full">Champions</span>
+                        <i class="fa-solid fa-trophy text-amber-400 text-5xl my-4 block"></i>
+                        <h3 class="text-2xl font-bold text-amber-400 mb-1">1st Winner</h3>
+                        <div class="text-4xl font-black text-white my-2">₹5,000</div>
+                    </div>
+                    <span class="text-xs text-amber-400/80 uppercase tracking-widest font-bold mt-4">+ Grand Trophy</span>
+                </div>
+                <!-- 3rd Place -->
+                <div class="bg-zinc-900/40 border border-zinc-800 p-6 rounded-2xl text-center md:order-3 flex flex-col justify-between hover:border-zinc-700 transition">
+                    <div>
+                        <i class="fa-solid fa-award text-amber-700 text-4xl mb-4"></i>
+                        <h3 class="text-xl font-bold text-amber-700 mb-1">3rd Place</h3>
+                        <div class="text-3xl font-extrabold text-white my-2">₹1,500</div>
+                    </div>
+                    <span class="text-xs text-zinc-500 uppercase tracking-widest font-semibold mt-4">+ Official Trophy</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Match Rules -->
+        <section class="bg-zinc-900/30 border border-zinc-800 rounded-2xl p-6 md:p-8">
+            <h2 class="text-2xl font-bold mb-6 flex items-center space-x-3">
+                <i class="fa-solid fa-scroll text-amber-500"></i>
+                <span>Match Rules & Guidelines</span>
+            </h2>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-zinc-300">
+                <li class="flex items-start space-x-3 bg-zinc-900/80 p-3 rounded-lg border border-zinc-800/80">
+                    <i class="fa-solid fa-circle-check text-amber-500 mt-1"></i>
+                    <span><strong>Match Format:</strong> Strictly 6 overs per innings.</span>
+                </li>
+                <li class="flex items-start space-x-3 bg-zinc-900/80 p-3 rounded-lg border border-zinc-800/80">
+                    <i class="fa-solid fa-circle-check text-amber-500 mt-1"></i>
+                    <span><strong>Bowling Limit:</strong> 1 bowler can bowl a maximum of 2 overs.</span>
+                </li>
+                <li class="flex items-start space-x-3 bg-zinc-900/80 p-3 rounded-lg border border-zinc-800/80">
+                    <i class="fa-solid fa-circle-check text-amber-500 mt-1"></i>
+                    <span><strong>Bowling Action:</strong> Bowler must deliver standing inside the box.</span>
+                </li>
+                <li class="flex items-start space-x-3 bg-zinc-900/80 p-3 rounded-lg border border-zinc-800/80">
+                    <i class="fa-solid fa-circle-check text-amber-500 mt-1"></i>
+                    <span><strong>Equipment:</strong> Low-bounce tennis balls will be used.</span>
+                </li>
+                <li class="flex items-start space-x-3 bg-zinc-900/80 p-3 rounded-lg border border-zinc-800/80 md:col-span-2">
+                    <i class="fa-solid fa-circle-check text-amber-500 mt-1"></i>
+                    <span><strong>Extras:</strong> Exactly 1 extra run awarded per wide ball.</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Registration & Payment Grid -->
+        <section id="register" class="scroll-mt-24">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold uppercase tracking-wide">Team <span class="text-amber-500">Registration</span></h2>
+                <p class="text-zinc-400 text-sm mt-1">Complete your payment via UPI and submit details below to confirm entry on WhatsApp.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Payment Card -->
+                <div class="lg:col-span-5 bg-zinc-900 border border-zinc-800 p-6 rounded-2xl text-center">
+                    <h3 class="text-xl font-bold mb-2">Step 1: Pay Entry Fee</h3>
+                    <p class="text-zinc-400 text-sm mb-4">Amount: <strong class="text-amber-400 font-bold">₹500</strong></p>
+                    
+                    <!-- Dynamic QR Code Container -->
+                    <div class="bg-white p-4 rounded-xl inline-block shadow-lg my-2">
+                        <img id="upi-qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=9164299037-2@ybl%26pn=Nishant%20Gundi%26am=500%26cu=INR" alt="UPI Payment QR Code" class="w-48 h-48 mx-auto">
+                    </div>
+
+                    <div class="mt-4 space-y-2">
+                        <div class="text-xs text-zinc-500 uppercase tracking-wider font-semibold">UPI ID</div>
+                        <div class="bg-zinc-950 border border-zinc-800 rounded-lg p-2 flex justify-between items-center max-w-xs mx-auto">
+                            <span class="text-xs font-mono text-amber-400 select-all">9164299037-2@ybl</span>
+                            <span class="text-xs text-zinc-400">(Nishant Gundi)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Registration Form -->
+                <div class="lg:col-span-7 bg-zinc-900 border border-zinc-800 p-6 md:p-8 rounded-2xl">
+                    <h3 class="text-xl font-bold mb-6">Step 2: Submit Details via WhatsApp</h3>
+                    <form id="whatsappForm" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1">Team Name</label>
+                            <input type="text" id="teamName" required placeholder="e.g. Guledgudd Strikers" class="w-full bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-2.5 text-zinc-100 focus:outline-none focus:border-amber-500 transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1">Captain Name</label>
+                            <input type="text" id="captainName" required placeholder="Full Name" class="w-full bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-2.5 text-zinc-100 focus:outline-none focus:border-amber-500 transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1">Phone / WhatsApp Number</label>
+                            <input type="tel" id="phoneNumber" required pattern="[0-9]{10}" placeholder="10-digit mobile number" class="w-full bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-2.5 text-zinc-100 focus:outline-none focus:border-amber-500 transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1">Transaction Ref / UTR ID</label>
+                            <input type="text" id="utrId" required placeholder="12-digit UPI transaction reference" class="w-full bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-2.5 text-zinc-100 focus:outline-none focus:border-amber-500 transition">
+                        </div>
+
+                        <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-black py-3 rounded-lg transition duration-200 mt-2 shadow-lg shadow-emerald-600/20 flex items-center justify-center space-x-2">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Confirm Registration on WhatsApp</span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="border-t border-zinc-800 pt-12">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-bold uppercase">Contact <span class="text-amber-500">Organizers</span></h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                <div class="bg-zinc-900/40 border border-zinc-800/80 p-4 rounded-xl">
+                    <div class="text-xs text-zinc-500 uppercase font-semibold">Joyton Zalki</div>
+                    <a href="tel:8867964546" class="text-amber-400 font-bold hover:underline mt-1 block">8867964546</a>
+                </div>
+                <div class="bg-zinc-900/40 border border-zinc-800/80 p-4 rounded-xl">
+                    <div class="text-xs text-zinc-500 uppercase font-semibold">Peter Zalki</div>
+                    <a href="tel:8296490122" class="text-amber-400 font-bold hover:underline mt-1 block">8296490122</a>
+                </div>
+                <div class="bg-zinc-900/40 border border-zinc-800/80 p-4 rounded-xl">
+                    <div class="text-xs text-zinc-500 uppercase font-semibold">Official Email</div>
+                    <a href="mailto:youthguledguddacricket@gmail.com" class="text-amber-400 font-bold hover:underline text-sm mt-1 block">youthguledguddacricket@gmail.com</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-800 py-6 text-center text-xs text-zinc-500">
+        <p>&copy; 2026 ICC YOUTH Tournament. All Rights Reserved. Guledgudd.</p>
+    </footer>
+
+    <!-- Direct WhatsApp Redirect Script -->
+    <script>
+        document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const team = encodeURIComponent(document.getElementById('teamName').value);
+            const captain = encodeURIComponent(document.getElementById('captainName').value);
+            const phone = encodeURIComponent(document.getElementById('phoneNumber').value);
+            const utr = encodeURIComponent(document.getElementById('utrId').value);
+
+            // Target organizer WhatsApp number: 9164299037
+            const organizerNumber = "919164299037"; 
+
+            const message = `*NEW REGISTRATION - ICC YOUTH 2026*%0A%0A` +
+                            `*Team Name:* ${team}%0A` +
+                            `*Captain Name:* ${captain}%0A` +
+                            `*Contact Number:* ${phone}%0A` +
+                            `*Payment UTR/Ref ID:* ${utr}%0A%0A` +
+                            `_Please confirm my entry!_`;
+
+            window.open(`https://wa.me/${organizerNumber}?text=${message}`, '_blank');
+        });
+    </script>
+</body>
+</html>
+
